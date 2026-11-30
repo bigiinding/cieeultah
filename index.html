@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Little Archive of You</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+<div class="grain" aria-hidden="true"></div>
+<div class="curtain" id="curtain" aria-hidden="true"></div>
+<div class="toast" id="toast" role="status"></div>
+
+<!-- 1. INTRO -->
+<section class="intro" id="intro">
+  <p class="small">archive no 22 <span id="yr"></span> / 30 November 2026</p>
+  <h1 id="introTitle" aria-label="well, look who's getting older."></h1>
+  <p class="sub" id="introSub"></p>
+  <button class="btn" id="openBtn" hidden>[ open the archive ]</button>
+</section>
+
+<main id="site" hidden>
+  <!-- 2. MAIN -->
+  <header class="hero" id="top">
+    <div class="hero-text">
+      <p class="small">this page is temporarily dedicated to you.</p>
+      <h2 class="name" id="name">BSBSB</h2>
+      <p class="date" id="date"></p>
+    </div>
+    <figure class="hero-photo reveal">
+      <img id="mainPhoto" alt="Main photo">
+      <figcaption id="mainCap"></figcaption>
+    </figure>
+  </header>
+
+  <!-- 3. MEMORY ARCHIVE -->
+  <section class="sec" id="archive">
+    <h3 class="title">memory archive</h3>
+    <p class="note reveal">tap a photo to look closer.</p>
+    <div class="polaroids" id="polaroids"></div>
+    <h4 class="sub-title reveal">contact sheet</h4>
+    <div class="sheet reveal" id="sheet"></div>
+  </section>
+
+  <!-- 4. RANDOM THINGS -->
+  <section class="sec" id="random">
+    <h3 class="title">random things</h3>
+    <div class="clips" id="clips"></div>
+  </section>
+
+  <!-- 5. LETTER -->
+  <section class="sec" id="letter">
+    <h3 class="title">the letter</h3>
+    <button class="btn" id="letterBtn" aria-expanded="false" aria-controls="paper">[ open the letter ]</button>
+    <article class="paper" id="paper"><div class="paper-in" id="paperIn"></div></article>
+  </section>
+
+  <!-- 6. SURPRISE -->
+  <section class="sec surprise" id="surprise">
+    <h3 class="title">little surprise</h3>
+    <p class="note">there's a button here. you probably shouldn't press it.</p>
+    <button class="secret" id="secretBtn">don't press</button>
+    <p class="secret-msg" id="secretMsg" aria-live="polite"></p>
+  </section>
+
+  <!-- 7. FINAL -->
+  <footer class="final" id="final">
+    <h3 class="big" id="f1"></h3>
+    <p class="serif-p" id="f2"></p>
+    <p class="end" id="f3"></p>
+    <a href="#top" class="small back">back to top</a>
+  </footer>
+</main>
+
+<button class="music" id="musicBtn" aria-label="Play music" hidden><span id="musicIcon">&#9654;</span><span class="music-t" id="musicT">play</span></button>
+<audio id="audio" loop preload="none"></audio>
+
+<div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+  <button class="lb-x" id="lbX" aria-label="Close">close</button>
+  <button class="lb-n lb-p" id="lbP" aria-label="Previous">&#8592;</button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb-n lb-nx" id="lbN" aria-label="Next">&#8594;</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
